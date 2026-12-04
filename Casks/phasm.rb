@@ -1,8 +1,8 @@
 cask "phasm" do
   arch arm: "arm64"
 
-  version "0.4.16"
-  sha256 "1e165f457c75afd95dd76e301b31dd9d83fff14b48e2db60843929b205458d85"
+  version "0.4.17"
+  sha256 "ffc456b971f808065a6b63746bdf6b1c2fd8cbd5772f93c42479816346a5b1fb"
 
   url "https://github.com/yushman/phasm/releases/download/v#{version}/Phasm-#{version}-#{arch}.zip"
   name "Phasm"
